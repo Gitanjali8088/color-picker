@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Color Playground</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Interactive Color Playground</h1>
+
+        <div class="picker">
+            <label>Background Color:</label>
+            <input type="color" id="bgColorInput">
+            <button id="randomBgBtn">Random BG</button>
+        </div>
+
+        <div class="picker">
+            <label>Text Color:</label>
+            <input type="color" id="textColorInput">
+            <button id="randomTextBtn">Random Text</button>
+        </div>
+
+        <p id="sampleText">This is a sample text!</p>
+
+        <div class="color-codes">
+            <p>HEX: <span id="hexCode">#ffffff</span></p>
+            <p>RGB: <span id="rgbCode">rgb(255, 255, 255)</span></p>
+        </div>
+
+        <button id="copyBtn">Copy HEX Code</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
